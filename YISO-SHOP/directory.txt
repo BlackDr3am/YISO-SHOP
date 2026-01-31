@@ -1,0 +1,14 @@
+tienda-digital/
+│
+├── index.html
+├── styles.css
+├── js/
+│   ├── main.js
+│   ├── product.js
+│   ├── cart.js
+│   ├── admin.js
+│   ├── comments.js
+│   ├── storage.js
+│   └── ui.js
+└── assets/
+    └── (imágenes por defecto)
